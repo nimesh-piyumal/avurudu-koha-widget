@@ -19,7 +19,7 @@ Add the following code inside the `<body>` tag of your website, preferably right
 If you want to use the default settings, simply add the script:
 
 ```html
-<script src="[https://cdn.jsdelivr.net/gh/nimesh-piyumal/koha.js@main/koha.min.js](https://cdn.jsdelivr.net/gh/nimesh-piyumal/koha.js@main/koha.min.js)"></script>
+<script src="https://cdn.jsdelivr.net/gh/nimesh-piyumal/koha.js@main/koha.min.js"></script>
 ```
 
 ### 2. Advanced Usage (Custom Configuration)
@@ -34,7 +34,7 @@ You can customize the widget by defining the `KohaConfig` object **before** load
       targetElements: ['.my-card', 'h1', 'img']  // CSS selectors for landing spots
   };
 </script>
-<script src="[https://cdn.jsdelivr.net/gh/nimesh-piyumal/koha.js@main/koha.min.js](https://cdn.jsdelivr.net/gh/nimesh-piyumal/koha.js@main/koha.min.js)"></script>
+<script src="https://cdn.jsdelivr.net/gh/nimesh-piyumal/koha.js@main/koha.min.js"></script>
 ```
 
 ## ⚙️ Configuration Options
